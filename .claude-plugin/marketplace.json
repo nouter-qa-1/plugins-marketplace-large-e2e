@@ -1,0 +1,1 @@
+{"name":"plugins-marketplace-large-e2e","owner":{"name":"Nouter QA"},"plugins":[{"name":"large-kit","source":"./large-kit","description":"Test plugin in a large repository."}]}
